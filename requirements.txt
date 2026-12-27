@@ -1,0 +1,7 @@
+pandas
+streamlit
+pyarrow
+duckdb
+scipy
+matplotlib
+reportlab

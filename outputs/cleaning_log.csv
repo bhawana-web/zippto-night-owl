@@ -1,0 +1,9 @@
+issue,rows_affected,fix,rows_after
+Raw rows,0,-,340249
+UTC timestamps (legacy_pos) mixed with IST,102224,Added 5h30m,340249
+City spelling variants,102359,Mapped to 4 canonical names,340249
+Test orders (C_TEST_QA),917,Removed,339332
+Duplicate rows (same order_id + status),3685,Kept one copy,335647
+Refunds stored as negative rows,10005,Moved to a refund column on the parent order,325642
+Cancelled orders,8661,Excluded,316981
+Check: refunds with no delivered parent,0,Reported only,316981
